@@ -1,4 +1,5 @@
 # maji-ndogo-analytics
+https://github.com/yoni638/maji-ndogo-analytics
 
 What problem did the Ministry of Agriculture have at the start?
 hey were trying to manage farming operations field layouts, tractor movement, fuel usage, and crop revenue—manually without a reliable, standardized system to track where tractors drove, how much fuel was used, or which crop plans actually made the most money.
